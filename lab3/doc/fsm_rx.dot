@@ -1,0 +1,16 @@
+digraph spi_rx_logic {
+  graph [rankdir=LR, bgcolor="white", fontname="DejaVu Sans", pad=0.3, nodesep=0.5, ranksep=0.6, dpi=160];
+  node  [shape=box, style="rounded,filled", fillcolor="#F3F7EC", color="#4E7A2A", penwidth=1.4, fontname="DejaVu Sans", fontsize=11];
+  edge  [fontname="DejaVu Sans", fontsize=10, color="#444444", arrowsize=0.8];
+
+  miso  [label="MISO\n(вхід)", shape=cds, fillcolor="#FFF5E0", color="#A0702A"];
+  sync  [label="Синхронізатор\n2 тригери\nmiso_meta → miso_sync"];
+  shreg [label="Зсувний регістр shreg[N-1:0]\nпо sample_i:\nshreg ← shreg[N-2:0] & miso_sync"];
+  out   [label="Вихідний регістр data_r\nпо latch_i:\ndata_r ← shreg"];
+  rx    [label="rx_data_o", shape=cds, fillcolor="#FFF5E0", color="#A0702A"];
+  ctl   [label="spi_master FSM\nsample_i: CPHA=0 → передні фронти\n               CPHA=1 → задні фронти\nlatch_i: стан HOLD → DONE", fillcolor="#EAF2FB", color="#2F5D8A"];
+
+  miso -> sync -> shreg -> out -> rx;
+  ctl -> shreg [label="sample_i", style=dashed];
+  ctl -> out   [label="latch_i", style=dashed];
+}

@@ -1,0 +1,22 @@
+digraph spi_master_fsm {
+  graph [rankdir=TB, bgcolor="white", fontname="DejaVu Sans", pad=0.3, nodesep=0.6, ranksep=0.5, dpi=160];
+  node  [shape=ellipse, style="filled", fillcolor="#EAF2FB", color="#2F5D8A", penwidth=1.6, fontname="DejaVu Sans", fontsize=12];
+  edge  [fontname="DejaVu Sans", fontsize=10, color="#444444", arrowsize=0.8];
+
+  reset [shape=point, width=0.12, color="black"];
+  IDLE     [label="IDLE\nSS_n=1, SCK=CPOL\nbusy=0", peripheries=2];
+  SETUP    [label="SETUP\nSS_n=0\nочікування T_SCK/2"];
+  TRANSFER [label="TRANSFER\nSS_n=0\n2·N фронтів SCK\nзсув / вибірка"];
+  HOLD     [label="HOLD\nSS_n=0\nочікування T_SCK/2"];
+  DONE     [label="DONE\nSS_n=1\ndone=1 (1 такт)"];
+
+  reset -> IDLE [label="rst=1"];
+  IDLE -> IDLE [label="start=0"];
+  IDLE -> SETUP [label="start=1 /\nSS_n←0, tx_load"];
+  SETUP -> SETUP [label="half_tick=0"];
+  SETUP -> TRANSFER [label="half_tick=1"];
+  TRANSFER -> TRANSFER [label="half_tick=1, edge_cnt<2N-1 /\nSCK←¬SCK, edge_cnt++\nshift або sample"];
+  TRANSFER -> HOLD [label="half_tick=1,\nedge_cnt=2N-1 /\nостанній фронт SCK"];
+  HOLD -> DONE [label="half_tick=1 /\nSS_n←1, rx_latch"];
+  DONE -> IDLE [label="1 такт"];
+}

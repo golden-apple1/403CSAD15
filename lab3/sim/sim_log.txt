@@ -1,0 +1,56 @@
+=== SPI test: CPOL='0' CPHA='0' ===
+Word 0: Master RX = 0x96  OK
+Word 0: Slave  RX = 0xA5  OK
+Word 1: Master RX = 0xC3  OK
+Word 1: Slave  RX = 0x3C  OK
+Word 2: Master RX = 0x01  OK
+Word 2: Slave  RX = 0xFF  OK
+Word 3: Master RX = 0x80  OK
+Word 3: Slave  RX = 0x00  OK
+Word 4: Master RX = 0x7E  OK
+Word 4: Slave  RX = 0x5A  OK
+Word 5: Master RX = 0xFF  OK
+Word 5: Slave  RX = 0x81  OK
+TEST PASSED: 12 checks, 0 errors
+=== SPI test: CPOL='0' CPHA='1' ===
+Word 0: Master RX = 0x96  OK
+Word 0: Slave  RX = 0xA5  OK
+Word 1: Master RX = 0xC3  OK
+Word 1: Slave  RX = 0x3C  OK
+Word 2: Master RX = 0x01  OK
+Word 2: Slave  RX = 0xFF  OK
+Word 3: Master RX = 0x80  OK
+Word 3: Slave  RX = 0x00  OK
+Word 4: Master RX = 0x7E  OK
+Word 4: Slave  RX = 0x5A  OK
+Word 5: Master RX = 0xFF  OK
+Word 5: Slave  RX = 0x81  OK
+TEST PASSED: 12 checks, 0 errors
+=== SPI test: CPOL='1' CPHA='0' ===
+Word 0: Master RX = 0x96  OK
+Word 0: Slave  RX = 0xA5  OK
+Word 1: Master RX = 0xC3  OK
+Word 1: Slave  RX = 0x3C  OK
+Word 2: Master RX = 0x01  OK
+Word 2: Slave  RX = 0xFF  OK
+Word 3: Master RX = 0x80  OK
+Word 3: Slave  RX = 0x00  OK
+Word 4: Master RX = 0x7E  OK
+Word 4: Slave  RX = 0x5A  OK
+Word 5: Master RX = 0xFF  OK
+Word 5: Slave  RX = 0x81  OK
+TEST PASSED: 12 checks, 0 errors
+=== SPI test: CPOL='1' CPHA='1' ===
+Word 0: Master RX = 0x96  OK
+Word 0: Slave  RX = 0xA5  OK
+Word 1: Master RX = 0xC3  OK
+Word 1: Slave  RX = 0x3C  OK
+Word 2: Master RX = 0x01  OK
+Word 2: Slave  RX = 0xFF  OK
+Word 3: Master RX = 0x80  OK
+Word 3: Slave  RX = 0x00  OK
+Word 4: Master RX = 0x7E  OK
+Word 4: Slave  RX = 0x5A  OK
+Word 5: Master RX = 0xFF  OK
+Word 5: Slave  RX = 0x81  OK
+TEST PASSED: 12 checks, 0 errors

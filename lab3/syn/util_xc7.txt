@@ -1,0 +1,81 @@
+
+3. Printing statistics.
+
+=== spi_master ===
+
+   Number of wires:                 85
+   Number of wire bits:            436
+   Number of public wires:          67
+   Number of public wire bits:     403
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 68
+     BUFG                            1
+     CARRY4                          1
+     FDRE                           15
+     FDSE                            1
+     IBUF                           12
+     INV                             1
+     LUT2                            8
+     LUT3                            2
+     LUT4                            6
+     LUT5                            1
+     LUT6                            5
+     OBUF                           13
+     spi_rx_8                        1
+     spi_tx_8_c4ea21bb365bbeeaf5f2c654883e56d11e43c44e      1
+
+=== spi_rx_8 ===
+
+   Number of wires:                 16
+   Number of wire bits:             64
+   Number of public wires:          16
+   Number of public wire bits:      64
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     FDRE                           18
+
+=== spi_tx_8_c4ea21bb365bbeeaf5f2c654883e56d11e43c44e ===
+
+   Number of wires:                 27
+   Number of wire bits:             88
+   Number of public wires:          19
+   Number of public wire bits:      80
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 16
+     FDRE                            8
+     LUT4                            1
+     LUT5                            7
+
+=== design hierarchy ===
+
+   spi_master                        1
+     spi_rx_8                        1
+     spi_tx_8_c4ea21bb365bbeeaf5f2c654883e56d11e43c44e      1
+
+   Number of wires:                128
+   Number of wire bits:            588
+   Number of public wires:         102
+   Number of public wire bits:     547
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                100
+     BUFG                            1
+     CARRY4                          1
+     FDRE                           41
+     FDSE                            1
+     IBUF                           12
+     INV                             1
+     LUT2                            8
+     LUT3                            2
+     LUT4                            7
+     LUT5                            8
+     LUT6                            5
+     OBUF                           13
+
